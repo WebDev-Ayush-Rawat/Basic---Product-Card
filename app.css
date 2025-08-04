@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-family: "Poppins",sans-serif;
+    font-size: 1.2rem;
+    color: rgb(65, 62, 62);
+}
+
+.Container{
+    max-width: 120rem;
+    width: 90%;
+    margin: 0 auto;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Card{
+    max-width: 70rem;
+    min-width: 30rem;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10rem 20rem;
+    background-color: rgb(219, 217, 144);
+    border-radius: 30px;
+    transition: 0.5s ease;
+}
+
+.Card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+
+}
+
+.Card_image{
+    width: 200px;
+    border-radius: 50%;
+}
+
+.Card_heading{
+    font-size: 5rem;
+}
+
+.Card_price{
+    font-size: 3rem;
+    margin-bottom: 4rem;
+}
+
+.btn{
+    text-decoration: none;
+    font-size: 3rem;
+    color: rgb(65, 62, 62);
+    background-color: rgb(216, 221, 219);
+    padding: 1rem 3rem;
+    border-radius: 50px;
+    transition: 0.5s ease;
+}
+
+.btn:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+
+}

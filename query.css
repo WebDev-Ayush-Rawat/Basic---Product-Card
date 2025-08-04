@@ -1,0 +1,26 @@
+@media (max-width: 768px){
+    .Container{
+        width: 80%;
+    }
+
+    .Card{
+        padding: 5rem 8rem;
+        border-radius: 15px;
+    }
+
+    .Card_heading{
+        font-size:3rem;
+    }
+
+    .Card_price{
+        font-size:2rem ;
+        margin-bottom: 2rem;
+    }
+
+    .btn{
+        font-size: 1.5rem;
+        
+    }
+
+
+}
